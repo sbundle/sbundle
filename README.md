@@ -4,6 +4,8 @@ This account houses [sbundle-repo](https://github.com/sbundle/sbundle-repo) and 
 
 ## What is Xcuts?
 
+__*"Don't have a Mac? No problem. Get coding with Xcuts, and see instant results, no compiling needed."*__\
+\
 Xcuts is an extension of Apple's Shortcuts. It began as a package manager, and then evolved to have a UN*X-like terminal and javascript module system.\
 `.sbundle` packages can contain shortcuts, shell scripts, and javascript programs. Learn more about Sunbundler at sbundle-repo.
 
